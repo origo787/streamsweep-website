@@ -109,3 +109,14 @@ footer .bar{justify-content:space-between;font-size:13px;gap:10px}
 #socialsweep{--accent:light-dark(#ae374d,#ff9ba2)}
 .suite article:target{outline:2px solid var(--accent)}
 @media(max-width:960px){.suite{grid-template-columns:1fr;gap:14px}.suite article{padding:22px}.lead{margin-top:20px}}
+/* Video artwork stays inside the selectable watchlist cards. */
+.poster{container-type:inline-size}
+.poster:before,.poster:after{content:"";position:absolute;pointer-events:none}
+.poster:before{top:47%;left:50%;transform:translate(-50%,-50%);width:24%;aspect-ratio:1;border-radius:50%;border:1.5px solid #fffd;background:#08112099 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M7 4L21 12 7 20Z'/%3E%3C/svg%3E") center/58% no-repeat;box-shadow:0 4px 16px #080e2033}
+.poster:after{left:8%;right:8%;bottom:8%;height:1.6%;border-radius:6px;background:linear-gradient(to right,#58aaff var(--played,42%),#ffffff63 0)}
+.poster:first-child{--played:24%}
+.poster:last-child{--played:81%}
+.poster:first-child:before{left:31%}
+.poster:last-child:before{left:69%}
+.poster time{position:absolute;bottom:13%;right:8%;font:600 7cqw/1.5 "Segoe UI",sans-serif;background:#060919c9;color:white;padding:0 3%;border-radius:4px}
+.poster:first-child time{right:auto;left:8%}
