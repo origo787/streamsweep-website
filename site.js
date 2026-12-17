@@ -32,7 +32,9 @@ if(selectAll){
   cards.forEach(c=>c.ariaPressed=state)
   update()
  }
- const preview=document.querySelector('#preview')
+}
+const preview=document.querySelector('#preview')
+if(preview){
  const sections=document.querySelectorAll('.tour details')
  sections.forEach(section=>section.ontoggle=()=>{
   if(!section.open)return
