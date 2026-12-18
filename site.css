@@ -120,3 +120,7 @@ footer .bar{justify-content:space-between;font-size:13px;gap:10px}
 .poster:last-child:before{left:69%}
 .poster time{position:absolute;bottom:13%;right:8%;font:600 7cqw/1.5 "Segoe UI",sans-serif;background:#060919c9;color:white;padding:0 3%;border-radius:4px}
 .poster:first-child time{right:auto;left:8%}
+header .donate{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#17365e;color:#fff;border:1px solid #ffffff38}
+header .donate:hover,header .donate:focus-visible{background:#2457a8;color:#fff}
+header .donate+button{margin-left:calc(10px - clamp(16px,3vw,42px))}
+@media(max-width:900px){header .donate+button{margin-left:0}}
